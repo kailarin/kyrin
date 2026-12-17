@@ -8,7 +8,7 @@ establish a support, maintenance or backport schedule.
 
 ## Published milestones
 
-The [v0.1.0 GitHub pre-release](https://github.com/mohammadhosseinzakeri10/kyrin/releases/tag/v0.1.0)
+The [v0.1.0 GitHub pre-release](https://github.com/kailarin/kyrin/releases/tag/v0.1.0)
 identifies the initial portfolio milestone. Use its tag and checksums to
 reproduce that source or obtain its wheel and source distribution. Subsequent
 changes on `main` are tracked as unreleased until the maintainer approves a

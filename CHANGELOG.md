@@ -55,4 +55,4 @@ Initial public portfolio release (alpha).
 - Some actions report dispatch without a verified visible effect. No claim
   of production readiness or comprehensive security auditing is made.
 
-[0.1.0]: https://github.com/mohammadhosseinzakeri10/kyrin/releases/tag/v0.1.0
+[0.1.0]: https://github.com/kailarin/kyrin/releases/tag/v0.1.0

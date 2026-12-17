@@ -3,7 +3,7 @@
 Start by opening the KYRIN control center, then configure recognition, voice
 output and desktop actions separately. The instructions below use public
 `main`, including its GNOME extensions. The original
-[v0.1.0 pre-release](https://github.com/mohammadhosseinzakeri10/kyrin/releases/tag/v0.1.0)
+[v0.1.0 pre-release](https://github.com/kailarin/kyrin/releases/tag/v0.1.0)
 provides separately versioned build artifacts.
 
 ## 1. Install the development application
@@ -26,7 +26,7 @@ sudo apt-get install -y libportaudio2 libegl1 libopengl0 ffmpeg speech-dispatche
 From a directory where you want to keep the source:
 
 ```bash
-git clone --branch main https://github.com/mohammadhosseinzakeri10/kyrin.git
+git clone --branch main https://github.com/kailarin/kyrin.git
 cd kyrin
 export PIP_CACHE_DIR="$PWD/local-data/pip-cache"
 export HF_HOME="$PWD/local-data/cache/huggingface"

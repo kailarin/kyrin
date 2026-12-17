@@ -8,9 +8,9 @@
 
 **موارد بسته‌شده:** تثبیت GitHub Actions، ادغام PR شمارهٔ ۲ و انتشار اولیهٔ
 `v0.1.0` انجام شده‌اند و در فهرست زیر نیستند.
-شواهد: [بررسی موفق main](https://github.com/mohammadhosseinzakeri10/kyrin/actions/runs/40365140836)،
-[درخواست ادغام](https://github.com/mohammadhosseinzakeri10/kyrin/pull/2)،
-[انتشار نسخه](https://github.com/mohammadhosseinzakeri10/kyrin/releases/tag/v0.1.0).
+شواهد: [بررسی موفق main](https://github.com/kailarin/kyrin/actions/runs/40365140836)،
+[درخواست ادغام](https://github.com/kailarin/kyrin/pull/2)،
+[انتشار نسخه](https://github.com/kailarin/kyrin/releases/tag/v0.1.0).
 نتیجه‌های ناموفقِ گزارش ممیزی، سابقهٔ پیش از این اصلاح‌اند.
 
 **جهت‌گیری پردازش مدل فرمان**

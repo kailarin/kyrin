@@ -11,7 +11,7 @@ been no independent comprehensive security audit.
 
 Use GitHub's **Report a vulnerability** form:
 
-https://github.com/mohammadhosseinzakeri10/kyrin/security/advisories/new
+https://github.com/kailarin/kyrin/security/advisories/new
 
 Include the affected commit/version, component, reproduction using synthetic
 data, expected boundary and observed result. Do not disclose vulnerabilities
