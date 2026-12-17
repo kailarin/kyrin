@@ -12,7 +12,7 @@
   Built by <a href="https://github.com/mohammadhosseinzakeri10">Mohammad Hossein Zakeri</a> · <a href="https://github.com/kailarin">Kailarin</a>
 </p>
 <p align="center">
-  <a href="https://github.com/mohammadhosseinzakeri10/kyrin/actions/workflows/quality.yml"><img src="https://github.com/mohammadhosseinzakeri10/kyrin/actions/workflows/quality.yml/badge.svg?branch=main" alt="Python quality checks"></a>
+  <a href="https://github.com/kailarin/kyrin/actions/workflows/quality.yml"><img src="https://github.com/kailarin/kyrin/actions/workflows/quality.yml/badge.svg?branch=main" alt="Python quality checks"></a>
   <a href="LICENSE">MIT license</a> · Python 3.14+ · Ubuntu 26.04 · GNOME Shell 50 · Alpha
 </p>
 <p align="center">
@@ -88,7 +88,7 @@ source:
 ```bash
 sudo apt-get update
 sudo apt-get install -y libportaudio2 libegl1 libopengl0 ffmpeg speech-dispatcher
-git clone --branch main https://github.com/mohammadhosseinzakeri10/kyrin.git
+git clone --branch main https://github.com/kailarin/kyrin.git
 cd kyrin
 python3.14 -m venv .venv
 .venv/bin/python -m pip install -r requirements/bootstrap.txt
@@ -144,7 +144,7 @@ Read the [architecture overview](docs/architecture/OVERVIEW.md),
 
 KYRIN is an open-source alpha. Public `main` carries the current reviewed
 source, and changes since the
-[v0.1.0 pre-release](https://github.com/mohammadhosseinzakeri10/kyrin/releases/tag/v0.1.0)
+[v0.1.0 pre-release](https://github.com/kailarin/kyrin/releases/tag/v0.1.0)
 are unreleased. There is no portable installer. Automated checks run headless
 with test doubles; live checks cover selected scenarios on one Ubuntu desktop.
 See [validation and known limits](docs/VALIDATION.md), the
@@ -171,7 +171,7 @@ PYTHONPATH="$PWD/src" .venv/bin/python scripts/development/check.py
 
 The full suite needs extra Ubuntu packages listed in
 [Contributing](CONTRIBUTING.md#development-setup), which also covers the review
-expectations for changes. Use [issues](https://github.com/mohammadhosseinzakeri10/kyrin/issues)
+expectations for changes. Use [issues](https://github.com/kailarin/kyrin/issues)
 for reproducible bug reports and follow the [code of conduct](CODE_OF_CONDUCT.md).
 Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
@@ -189,7 +189,7 @@ company brand behind our AI agents; its account is the central home for
 project introductions and company information.
 
 [Mohammad Hossein Zakeri](https://github.com/mohammadhosseinzakeri10) leads
-Kailarin and maintains KYRIN. The source repository is currently hosted on
-his personal account. For project support and contributions, use this
+Kailarin and maintains KYRIN. Kailarin hosts the source repository.
+For project support and contributions, use this
 repository’s issues and pull requests; for general company inquiries, see
 the [Kailarin profile](https://github.com/kailarin).
