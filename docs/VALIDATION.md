@@ -7,7 +7,7 @@ model, GPU, compositor or application.
 ## Current public development source
 
 Run the [quality gate](development/QUALITY_GATE.md) from the checkout you want
-to verify. Use the [Python quality workflow](https://github.com/mohammadhosseinzakeri10/kyrin/actions/workflows/quality.yml)
+to verify. Use the [Python quality workflow](https://github.com/kailarin/kyrin/actions/workflows/quality.yml)
 to find the run for an exact commit. CI checks syntax, Ruff, strict mypy, the
 deterministic suite, and distribution builds. Tests use headless Qt, temporary
 XDG paths and fake services. They exercise permission, target, lifecycle and
@@ -16,7 +16,7 @@ package contracts with synthetic evidence.
 ## Historical v0.1.0 checks
 
 The original public alpha had separate source, wheel and deterministic checks.
-See the [tagged validation record](https://github.com/mohammadhosseinzakeri10/kyrin/blob/v0.1.0/docs/VALIDATION.md)
+See the [tagged validation record](https://github.com/kailarin/kyrin/blob/v0.1.0/docs/VALIDATION.md)
 for its results and environment corrections. Those results apply to the
 original release and its check environment.
 

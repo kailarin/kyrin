@@ -67,10 +67,10 @@ kyrin-desktop = "kyrin.app.qt.main:main"
 
 
 [project.urls]
-Repository = "https://github.com/mohammadhosseinzakeri10/kyrin"
-Documentation = "https://github.com/mohammadhosseinzakeri10/kyrin/blob/main/docs/README.md"
-Issues = "https://github.com/mohammadhosseinzakeri10/kyrin/issues"
-Changelog = "https://github.com/mohammadhosseinzakeri10/kyrin/blob/main/CHANGELOG.md"
+Repository = "https://github.com/kailarin/kyrin"
+Documentation = "https://github.com/kailarin/kyrin/blob/main/docs/README.md"
+Issues = "https://github.com/kailarin/kyrin/issues"
+Changelog = "https://github.com/kailarin/kyrin/blob/main/CHANGELOG.md"
 
 
 # ---------------------------------------------------------------------------
